@@ -1,0 +1,34 @@
+
+
+<nav id="mainNav" class="navbar navbar-expand-lg navbar-main fixed-top"
+[class.navbar-scrolled]="isScrolled">
+    <div class="container">
+        <a class="navbar-brand-wrap" href="#home">
+            <div class="brand-icon">
+                 <img src="./assets/images/logo1.png" alt="">
+            </div>
+            <div>
+                <div class="brand-name">Sadbhavana Sarvajanik Foundation</div>
+                <div class="brand-sub">Education &bull; Empowerment</div>
+            </div>
+        </a>
+
+        <button class="navbar-toggler border-0 shadow-none fs-6" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navContent">
+            <ul class="navbar-nav ms-auto align-items-center gap-1">
+                <li class="nav-item"><a class="nav-link nav-link-custom" routerLink="/home" routerLinkActive="active" (click)="closeNavbar()">Home</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom" routerLink="/message" routerLinkActive="active" (click)="closeNavbar()">Founder's Message</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom" routerLink="/team" routerLinkActive="active" (click)="closeNavbar()">Team</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom" routerLink="/financials" routerLinkActive="active" (click)="closeNavbar()">Financials</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom" routerLink="/donors" routerLinkActive="active" (click)="closeNavbar()">Donors</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom" routerLink="/contact" routerLinkActive="active" (click)="closeNavbar()">Contact</a></li>
+                <li class="nav-item ms-lg-2 mt-3 mt-lg-0">
+                    <a class="btn btn-donate-nav" routerLink="/support" routerLinkActive="active" (click)="closeNavbar()">Donate Now</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>

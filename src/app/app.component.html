@@ -1,0 +1,18 @@
+<app-loader *ngIf="showLoader"></app-loader>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<main class="content">
+  <app-nav></app-nav>
+  <router-outlet></router-outlet>
+  <app-footer></app-footer>
+</main>
+
+<button
+  *ngIf="showScrollButton"
+  class="scroll-top-btn"
+  (click)="scrollToTop()"
+  aria-label="Scroll to top">
+  <i class="bi bi-arrow-up"></i>
+</button>
+
+<!-- <button class="" (click)="scrollToTop()">Testt</button> -->

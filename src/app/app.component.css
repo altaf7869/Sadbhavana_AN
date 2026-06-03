@@ -1,0 +1,56 @@
+.scroll-top-btn {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  width: 55px;
+  height: 55px;
+  border: none;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #065f46, #059669);  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.scroll-top-btn:hover {
+  transform: translateY(-5px);
+}
+
+ /* .scroll-top-btn {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #065f46, #059669);        
+  color: white;
+  border: none;
+  cursor: pointer; 
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+        box-shadow: 0 6px 20px rgba(6,95,70,0.35);
+       
+        z-index: 99999;
+        opacity: 0;
+        transform: translateY(20px);
+        transition: var(--transition);
+        pointer-events: none;
+    } */
+
+    /* .scroll-top-btn.visible {
+        opacity: 1;
+        transform: translateY(0);
+        pointer-events: all;
+    } */
+
+    .scroll-top-btn:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 30px rgba(6,95,70,0.45);
+    } 

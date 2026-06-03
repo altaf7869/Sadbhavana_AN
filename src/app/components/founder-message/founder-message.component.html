@@ -1,0 +1,173 @@
+<!-- <section id="message" class="message-section py-6 bg-white">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-5" data-aos="fade-right" data-aos-duration="1000">
+                <div class="founder-image-wrapper">
+                    <img src="assets/images/bava2.png" alt="Dr. Khurshid Hussain Syed" class="img-fluid rounded-4 shadow-lg">
+                </div>
+            </div>
+
+            <div class="col-lg-7" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                <div class="ps-lg-4">
+                    
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <div class="section-label m-0">
+                            <i class="bi bi-chat-quote-fill"></i> Founder's Message
+                        </div>
+                        <div class="lang-switcher">
+                            <button onclick="toggleLang('gu')" id="btn-gu" class="btn-lang active">ગુજરાતી</button>
+                            <button onclick="toggleLang('en')" id="btn-en" class="btn-lang">English</button>
+                        </div>
+                    </div>
+
+                    <h2 class="section-title mb-4 fw-bold">
+                        Building <span class="text-gradient-blue">Resilience</span> Through Education
+                    </h2>
+
+                    <div id="content-gu" class="lang-content">
+                        <div class="quote-block mb-4">
+                            <p class="quote-text fw-bold fst-italic ps-4">
+                                “સદભાવના સાર્વજનિક ફાઉન્ડેશન ખાતે, અમે માનીએ છીએ કે ખેડૂતોને સશક્ત બનાવવું એ સ્થિતિસ્થાપક સમુદાયોના નિર્માણ તરફનું પ્રથમ પગલું છે. જ્યારે ખેડૂતો સમૃદ્ધ થાય છે, ત્યારે તેમના બાળકોને શિક્ષણની સુવિધા મળે છે.”
+                            </p>
+                        </div>
+                        <p class="text-secondary mb-5 lead-sm">
+                            શિક્ષણ એ પ્રકાશ છે જે અંધકારને દૂર કરે છે અને તકોના દરવાજા ખોલે છે - ખાસ કરીને મુશ્કેલીઓમાં જન્મેલા બાળકો માટે. આપણી યાત્રા એક સરળ માન્યતા દ્વારા સંચાલિત છે: જ્યારે આપણે એક બાળકને શિક્ષિત કરીએ છીએ, ત્યારે આપણે આખા પરિવારને સશક્ત બનાવીએ છીએ.
+                        </p>
+                    </div>
+
+                    <div id="content-en" class="lang-content d-none">
+                        <div class="quote-block mb-4">
+                            <p class="quote-text fw-bold fst-italic ps-4">
+                                “At Sadbhavana Sarvajanik Foundation, we believe that empowering farmers is the first step toward building resilient communities. When farmers thrive, their children gain access to quality education.”
+                            </p>
+                        </div>
+                        <p class="text-secondary mb-5 lead-sm">
+                            Education is the light that dispels darkness and opens doors of opportunity. Our journey is guided by a simple belief: when we educate a child, we empower an entire family and shape a stronger nation.
+                        </p>
+                    </div>
+                    <div class="signature-block">
+                        <div class="signature-line"></div>
+                        <div>
+                            <h5 class="display-font fw-bold mb-0" style="color: var(--primary-dark); font-size: 1.15rem;">Dr. Khurshid Hussain Syed</h5>
+                            <p class="text-muted small mb-0 fw-semibold">Managing Trustee & Visionary</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+ -->
+<section id="message" class="message-section py-6 bg-white">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+
+            <div class="col-lg-5" data-aos="fade-right" data-aos-duration="1000">
+                <div class="founder-image-wrapper">
+                    <img
+                        src="assets/images/bava2.png"
+                        alt="Dr. Khurshid Hussain Syed"
+                        class="img-fluid rounded-4 shadow-lg">
+                </div>
+            </div>
+
+            <div
+                class="col-lg-7"
+                data-aos="fade-left"
+                data-aos-duration="1000"
+                data-aos-delay="200">
+
+                <div class="ps-lg-4">
+
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+
+                        <div class="section-label m-0">
+                            <i class="bi bi-chat-quote-fill"></i>
+                            Founder's Message
+                        </div>
+
+                        <div class="lang-switcher">
+
+                            <button
+                                id="btn-gu"
+                                class="btn-lang"
+                                [class.active]="selectedLang === 'gu'"
+                                (click)="toggleLang('gu')">
+                                ગુજરાતી
+                            </button>
+
+                            <button
+                                id="btn-en"
+                                class="btn-lang"
+                                [class.active]="selectedLang === 'en'"
+                                (click)="toggleLang('en')">
+                                English
+                            </button>
+
+                        </div>
+                    </div>
+
+                    <h2 class="section-title mb-4 fw-bold">
+                        Building
+                        <span class="text-gradient-blue">Resilience</span>
+                        Through Education
+                    </h2>
+
+                    <!-- Gujarati Content -->
+                    <div
+                        id="content-gu"
+                        class="lang-content"
+                        [class.d-none]="selectedLang !== 'gu'">
+
+                        <div class="quote-block mb-4">
+                            <p class="quote-text fw-bold fst-italic ps-4">
+                                “સદભાવના સાર્વજનિક ફાઉન્ડેશન ખાતે, અમે માનીએ છીએ કે ખેડૂતોને સશક્ત બનાવવું એ સ્થિતિસ્થાપક સમુદાયોના નિર્માણ તરફનું પ્રથમ પગલું છે. જ્યારે ખેડૂતો સમૃદ્ધ થાય છે, ત્યારે તેમના બાળકોને શિક્ષણની સુવિધા મળે છે.”
+                            </p>
+                        </div>
+
+                        <p class="text-secondary mb-5 lead-sm">
+                            શિક્ષણ એ પ્રકાશ છે જે અંધકારને દૂર કરે છે અને તકોના દરવાજા ખોલે છે - ખાસ કરીને મુશ્કેલીઓમાં જન્મેલા બાળકો માટે. આપણી યાત્રા એક સરળ માન્યતા દ્વારા સંચાલિત છે: જ્યારે આપણે એક બાળકને શિક્ષિત કરીએ છીએ, ત્યારે આપણે આખા પરિવારને સશક્ત બનાવીએ છીએ.
+                        </p>
+
+                    </div>
+
+                    <!-- English Content -->
+                    <div
+                        id="content-en"
+                        class="lang-content"
+                        [class.d-none]="selectedLang !== 'en'">
+
+                        <div class="quote-block mb-4">
+                            <p class="quote-text fw-bold fst-italic ps-4">
+                                “At Sadbhavana Sarvajanik Foundation, we believe that empowering farmers is the first step toward building resilient communities. When farmers thrive, their children gain access to quality education.”
+                            </p>
+                        </div>
+
+                        <p class="text-secondary mb-5 lead-sm">
+                            Education is the light that dispels darkness and opens doors of opportunity. Our journey is guided by a simple belief: when we educate a child, we empower an entire family and shape a stronger nation.
+                        </p>
+
+                    </div>
+
+                    <div class="signature-block">
+                        <div class="signature-line"></div>
+
+                        <div>
+                            <h5
+                                class="display-font fw-bold mb-0"
+                                style="color: var(--primary-dark); font-size: 1.15rem;">
+                                Dr. Khurshid Hussain Syed
+                            </h5>
+
+                            <p class="text-muted small mb-0 fw-semibold">
+                                Managing Trustee & Visionary
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>

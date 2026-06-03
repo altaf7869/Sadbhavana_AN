@@ -1,0 +1,71 @@
+<section id="financials" class="financials-section py-5">
+    <div class="container">
+
+        <!-- Header -->
+        <div class="text-center mb-5">
+             <div class="section-label">
+                    <i class="bi bi-file-check"></i> Transparency
+                </div>
+
+            <h2 class="fw-bold display-6">Audit Reports</h2>
+
+            <p class="text-muted mx-auto" style="max-width: 520px;">
+                Access verified financial statements of our trust. 
+                Download detailed year-wise reports instantly.
+            </p>
+        </div>
+
+        <!-- Cards -->
+        <div class="row g-4 justify-content-center">
+
+            <!-- Card -->
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="fy-card h-100">
+
+                    <div class="fy-top">
+                        <div class="fy-icon">
+                            <i class="bi bi-file-earmark-bar-graph"></i>
+                        </div>
+
+                        <span class="fy-badge current">Current</span>
+                    </div>
+
+                    <div class="fy-info text-center">
+                        <h5 class="fy-title">Financial Year</h5>
+                        <h3 class="fy-year">2025 - 2026</h3>
+                    </div>
+
+                    <button (click)="downloadFinPDF('2025-26')" class="btn btn-download w-100 text-white">
+                        <i class="bi bi-download me-2"></i> Download Report
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- Card -->
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="fy-card h-100">
+
+                    <div class="fy-top">
+                        <div class="fy-icon secondary">
+                            <i class="bi bi-file-earmark-check"></i>
+                        </div>
+
+                        <span class="fy-badge previous">Previous</span>
+                    </div>
+
+                    <div class="fy-info text-center">
+                        <h5 class="fy-title">Financial Year</h5>
+                        <h3 class="fy-year">2024 - 2025</h3>
+                    </div>
+
+                    <button (click)="downloadFinPDF('2024-25')" class="btn btn-download w-100 text-white">
+                        <i class="bi bi-download me-2"></i> Download Report
+                    </button>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
